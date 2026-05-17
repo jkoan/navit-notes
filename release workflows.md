@@ -1,0 +1,1 @@
+https://teamnewpipe.github.io/documentation/07_release_instructions/

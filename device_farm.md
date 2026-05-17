@@ -1,0 +1,6 @@
+- Akku Simulation
+- WLAN Simulation
+- GPS Simulation
+- Rom über tftp? -> hätte den Vorteil dass der Server gleich wissen könnte das device gebootet hat. Bei reboot kann man von einem bootloop ausgehen
+- Display capture -> RGB TTL interface?
+- Lautsprecher Aufnahme
